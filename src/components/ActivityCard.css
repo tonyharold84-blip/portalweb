@@ -1,0 +1,51 @@
+.activity-card {
+  background: rgba(15, 15, 40, 0.8);
+  border: 1px solid rgba(0, 243, 255, 0.1);
+  border-radius: 16px;
+  padding: 1.8rem;
+  transition: all 0.3s ease;
+}
+
+.activity-card:hover {
+  border-color: rgba(123, 47, 247, 0.4);
+  box-shadow: 0 8px 30px rgba(123, 47, 247, 0.08);
+  transform: translateY(-3px);
+}
+
+.activity-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 1rem;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+
+.activity-category {
+  font-size: 0.75rem;
+  font-weight: 600;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  padding: 0.3rem 0.8rem;
+  border: 1px solid;
+  border-radius: 20px;
+}
+
+.activity-date {
+  color: #6b7280;
+  font-size: 0.8rem;
+}
+
+.activity-title {
+  color: #fff;
+  font-size: 1.2rem;
+  font-weight: 700;
+  margin-bottom: 0.6rem;
+}
+
+.activity-description {
+  color: #8892a4;
+  font-size: 0.9rem;
+  line-height: 1.6;
+}
+
